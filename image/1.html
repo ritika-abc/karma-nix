@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nav Hover Scroll Effect</title>
+<style>
+    body {
+        margin: 0;
+        background: #111;
+        font-family: Arial, sans-serif;
+    }
+
+    nav {
+        display: flex;
+        gap: 40px;
+        padding: 20px;
+        background: #222;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 24px;
+        position: relative;
+        display: inline-block;
+        overflow: hidden;
+    }
+
+    nav a span {
+        display: inline-block;
+    }
+
+    /* upper copy */
+    nav a::after {
+        content: attr(data-text);
+        position: absolute;
+        left: 0;
+        top: -100%;
+        color: white;
+    }
+
+    /* Hover → animation chalega */
+    nav a:hover span {
+        animation: down 0.35s forwards;
+    }
+
+    nav a:hover::after {
+        animation: down 0.35s forwards;
+    }
+
+    /* Keyframes (scroll-down then stop) */
+    @keyframes down {
+        0% { transform: translateY(0); }
+        100% { transform: translateY(100%); }
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="#" data-text="Home"><span>Home</span></a>
+    <a href="#" data-text="About"><span>About</span></a>
+</nav>
+
+</body>
+</html>
