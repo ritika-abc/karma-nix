@@ -1820,20 +1820,22 @@ input.num-product::-webkit-inner-spin-button {
   color: #fff;
 }
 
- .block2 {
+.block2 {
   border-radius: 10px;
   overflow: hidden;
- }
+}
 
 /*//////////////////////////////////////////////////////////////////
 [ Block2 ]*/
 .block2-pic {
   position: relative;
-   height: 450px;
+  height: 450px;
 }
-.obj{
+
+.obj {
   object-fit: cover;
 }
+
 .block2-btn {
   position: absolute;
   bottom: -50px;
@@ -3355,100 +3357,104 @@ input.num-product::-webkit-inner-spin-button {
   border-radius: 200px;
 }
 
-.card_text p{
-  color:#333;
-      font-family: 'Poppins-ExtraLight';
-    font-size: 16px;
-    font-weight: 300;
-    line-height: 150%;
+.card_text p {
+  color: #333;
+  font-family: 'Poppins-ExtraLight';
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 150%;
 }
+
 .el {
   font-family: 'Poppins-ExtraLight';
 }
 
 /* 1px solid #0000001a */
-.card_text{
-  
-   border-bottom:  1px solid #0000001a ;
+.card_text {
+
+  border-bottom: 1px solid #0000001a;
 }
 
- 
+
 .revealing-image {
-	/* Create View Timeline */
-	view-timeline-name: --revealing-image;
-	view-timeline-axis: block;
+  /* Create View Timeline */
+  view-timeline-name: --revealing-image;
+  view-timeline-axis: block;
 
-	/* Attach animation, linked to the  View Timeline */
-	animation: linear reveal both;
-	animation-timeline: --revealing-image;
+  /* Attach animation, linked to the  View Timeline */
+  animation: linear reveal both;
+  animation-timeline: --revealing-image;
 
-	/* Tweak range when effect should run*/
-	animation-range: entry 25% cover 50%;
+  /* Tweak range when effect should run*/
+  animation-range: entry 25% cover 50%;
 }
+
 @keyframes reveal {
-	from {
-		opacity: 0;
-		clip-path: inset(45% 20% 45% 20%);
-	}
-	to {
-		opacity: 1;
-		clip-path: inset(0% 0% 0% 0%);
-	}
+  from {
+    opacity: 0;
+    clip-path: inset(45% 20% 45% 20%);
+  }
+
+  to {
+    opacity: 1;
+    clip-path: inset(0% 0% 0% 0%);
+  }
 }
 
 
 
-.btn-box{
+.btn-box {
   background-color: #000;
   border-radius: 50px;
   width: 200px;
   padding: 11px 0rem;
   color: rgb(255, 255, 255);
-transition: 0.4s;
- 
- }
+  transition: 0.4s;
 
-.btn-box:hover{
+}
+
+.btn-box:hover {
   background-color: #ffffff;
- 
+
   color: rgb(0, 0, 0);
   border: 1px solid black;
- }
+}
 
 
-.btn-box-hov{
+.btn-box-hov {
   background-color: #00000000;
   border-radius: 50px;
   width: 200px;
   transition: 0.4s;
 
-   padding: 11px 0rem;
+  padding: 11px 0rem;
   color: black;
   border: 1px solid black;
- }
+}
 
- 
-.btn-box-hov:hover{
+
+.btn-box-hov:hover {
   background-color: #000000;
   border-radius: 50px;
   width: 200px;
   transition: 0.4s;
 
-   padding: 11px 0rem;
+  padding: 11px 0rem;
   color: rgb(255, 255, 255);
   border: 1px solid black;
- }
+}
 
- .mirror_img_css{
+.mirror_img_css {
   height: 700px;
   object-fit: cover;
   width: 80%;
- /* object-position: 50% 0%; */
-    border-radius: 250px;
+  /* object-position: 50% 0%; */
+  border-radius: 250px;
   overflow: hidden;
   border: 1px solid black;
   padding: 20px;
- }
+}
+
 /*  
  #img_1:hover{
  
@@ -3458,25 +3464,53 @@ transition: 0.4s;
   background-size: cover;
 background-image: linear-gradient(rgba(255, 255, 255, 0)),url(../image/banner/alexanderafan-jy9oQ18FQko-unsplash.jpg);
  } */
-  /* #img_1:hover>img, #img_1:hover>h6{
+/* #img_1:hover>img, #img_1:hover>h6{
 display: none;
     transition: 0.4s;
 
  } */
 
- #mirror_img {
-			transition: opacity 0.5s ease;
-			/* smooth fade in/out */
-			opacity: 1;
-		}
+#mirror_img {
+  transition: opacity 0.5s ease;
+  /* smooth fade in/out */
+  opacity: 1;
+}
 
-    .bg_section{
-      background: url("../image/banner/pexels-anastasiya-gepp-654466-1462637.jpg");
-      width: 100%;
-      background-size: cover;
-      padding: 6rem 0rem;
-      background-position: center right;
-    }
-    .img_hov_none h6{
-      margin-top: 15px;
-    }
+.bg_section {
+  background: url("../image/banner/pexels-anastasiya-gepp-654466-1462637.jpg");
+  width: 100%;
+  background-size: cover;
+  padding: 6rem 0rem;
+  background-position: center right;
+}
+
+.img_hov_none h6 {
+  margin-top: 15px;
+}
+
+.s_box {
+  height: 400px;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.s_box img {
+  transition: 0.4s;
+  transform: scale(1);
+
+}
+
+.s_box:hover img {
+  transform: scale(1.1);
+}
+
+.unit_col{
+  color: #999;
+}
+
+.list_foot a{
+  font-size: 14px;
+}
+
+ 
